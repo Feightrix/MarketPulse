@@ -1,5 +1,5 @@
 {
-  "current_equity": 2452.74,
+  "current_equity": 2460.74,
   "execution": {
     "failed_order_count": 0,
     "fill_rate_pct": 100.0,
@@ -34,78 +34,78 @@
   "positions": {
     "BIL": {
       "avg_entry_price": 91.55,
-      "current_price": 91.41,
-      "market_value": 1060.991117,
+      "current_price": 91.3931,
+      "market_value": 1060.794959,
       "qty": 11.606948,
-      "unrealized_pl": -1.624972
+      "unrealized_pl": -1.82113
     },
     "IWM": {
       "avg_entry_price": 303.618,
-      "current_price": 274.45,
-      "market_value": 235.618893,
+      "current_price": 276.6275,
+      "market_value": 237.488305,
       "qty": 0.858513,
-      "unrealized_pl": -25.041107
+      "unrealized_pl": -23.171695
     },
     "QQQ": {
       "avg_entry_price": 734.344,
-      "current_price": 659.7,
-      "market_value": 134.816292,
+      "current_price": 665.45,
+      "market_value": 135.991362,
       "qty": 0.20436,
-      "unrealized_pl": -15.254248
+      "unrealized_pl": -14.079178
     },
     "SPY": {
       "avg_entry_price": 775.764,
-      "current_price": 734.15,
-      "market_value": 272.423977,
+      "current_price": 738.61,
+      "market_value": 274.078967,
       "qty": 0.371074,
-      "unrealized_pl": -15.441874
+      "unrealized_pl": -13.786884
     },
     "XLE": {
       "avg_entry_price": 62.11,
-      "current_price": 62.74,
-      "market_value": 217.497496,
+      "current_price": 63.9,
+      "market_value": 221.518807,
       "qty": 3.466648,
-      "unrealized_pl": 2.183989
+      "unrealized_pl": 6.2053
     },
     "XLK": {
       "avg_entry_price": 191.656,
-      "current_price": 162.52,
-      "market_value": 53.453478,
+      "current_price": 163.5699,
+      "market_value": 53.798794,
       "qty": 0.328904,
-      "unrealized_pl": -9.582947
+      "unrealized_pl": -9.237631
     },
     "XLP": {
       "avg_entry_price": 84.8,
-      "current_price": 91.02,
-      "market_value": 157.007498,
+      "current_price": 91.59,
+      "market_value": 157.990735,
       "qty": 1.724978,
-      "unrealized_pl": 10.729364
+      "unrealized_pl": 11.712601
     },
     "XLU": {
       "avg_entry_price": 43.88,
-      "current_price": 43.63,
-      "market_value": -43.63,
+      "current_price": 44.51,
+      "market_value": -44.51,
       "qty": -1.0,
-      "unrealized_pl": 0.25
+      "unrealized_pl": -0.63
     },
     "XLV": {
       "avg_entry_price": 167.716,
-      "current_price": 183.56,
-      "market_value": 68.545709,
+      "current_price": 184.22,
+      "market_value": 68.792169,
       "qty": 0.373424,
-      "unrealized_pl": 5.916529
+      "unrealized_pl": 6.162989
     },
     "XLY": {
       "avg_entry_price": 117.26,
-      "current_price": 120.19,
-      "market_value": -120.19,
+      "current_price": 121.42,
+      "market_value": -121.42,
       "qty": -1.0,
-      "unrealized_pl": -2.93
+      "unrealized_pl": -4.16
     }
   },
   "problems": [
     "Waiting for the 4:00-4:59 PM ET close capture window"
   ],
   "status": "WAITING_CLOSE_WINDOW",
-  "timestamp_utc": "2026-12-01T09:53:46.638377+00:00"
+  "timestamp_utc": "2026-12-02T16:45:16.747305+00:00"
 }
