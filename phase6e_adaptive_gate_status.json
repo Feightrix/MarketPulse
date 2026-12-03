@@ -5,5 +5,5 @@
   "phase": "6E",
   "problem": "Cannot compare Timestamp with datetime.date. Use ts == pd.Timestamp(date) or ts.date() == date instead.",
   "status": "ADAPTIVE_GATE_ERROR",
-  "timestamp_utc": "2026-12-02T12:58:52.311642+00:00"
+  "timestamp_utc": "2026-12-03T17:06:01.614132+00:00"
 }
