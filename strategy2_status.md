@@ -1,12 +1,12 @@
 # MarketPulse Strategy 2 — Strategy 1 Clone at 57.5% Risk Cap
 
-**Status: RISK_CAP_57_5_REBALANCED**
+**Status: RISK_CAP_57_5_HOLD**
 
 - Experiment: **CONTROL_CLONE_RISK_CAP_57_5**
 - Risk cap: **57.5%**
-- Shadow equity: **$2,412.28**
+- Shadow equity: **$2,421.54**
 - Flat broker cash equity: **$2,495.10**
-- Signal date: **2026-12-01**
+- Signal date: **2026-12-03**
 - Gross exposure: **95.00%**
 - Net exposure: **+85.00%**
 - Profit-lock overlay: **OFF**
@@ -15,10 +15,11 @@
 
 ## Current target weights
 - BIL: +36.125%
-- XLE: +14.187%
-- XLK: -2.500%
-- XLP: +18.363%
-- XLU: +18.825%
+- XLB: +2.500%
+- XLE: +14.409%
+- XLF: -2.500%
+- XLP: +15.852%
+- XLU: +18.614%
 - XLV: +2.500%
 - XLY: -2.500%
 
