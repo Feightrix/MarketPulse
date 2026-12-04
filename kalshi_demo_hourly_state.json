@@ -1,6 +1,6 @@
 {
   "daily": {
-    "2026-12-03": {
+    "2026-12-04": {
       "entries": 0,
       "estimated_risk": 0.0,
       "start_equity": 2500.0
@@ -31,7 +31,7 @@
         "series": "KXNDQHUD"
       }
     ],
-    "ts_utc": "2026-12-03T15:34:31.894017+00:00"
+    "ts_utc": "2026-12-04T08:46:15.472568+00:00"
   },
   "orders": [],
   "traded_tickers": []
