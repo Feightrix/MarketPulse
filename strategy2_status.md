@@ -4,22 +4,21 @@
 
 - Experiment: **CONTROL_CLONE_RISK_CAP_57_5**
 - Risk cap: **57.5%**
-- Shadow equity: **$2,421.54**
+- Shadow equity: **$2,431.10**
 - Flat broker cash equity: **$2,495.10**
-- Signal date: **2026-12-03**
-- Gross exposure: **95.00%**
+- Signal date: **2026-12-04**
+- Gross exposure: **100.00%**
 - Net exposure: **+85.00%**
 - Profit-lock overlay: **OFF**
 - Pyramiding overlay: **OFF (research only)**
 - Live-money trading: **LOCKED**
 
 ## Current target weights
-- BIL: +36.125%
+- BIL: +85.000%
 - XLB: +2.500%
-- XLE: +14.409%
-- XLF: -2.500%
-- XLP: +15.852%
-- XLU: +18.614%
+- XLE: +2.500%
+- XLK: -2.500%
+- XLU: -2.500%
 - XLV: +2.500%
 - XLY: -2.500%
 

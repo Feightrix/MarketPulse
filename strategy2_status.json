@@ -1,5 +1,5 @@
 {
-  "account_equity": 2421.538934426996,
+  "account_equity": 2431.096952569001,
   "account_status": "ACTIVE",
   "broker_cash": 2495.1,
   "broker_cash_equity": 2495.1,
@@ -7,15 +7,15 @@
   "broker_positions": {},
   "execution_mode": "synthetic_exact_weight_shadow",
   "experiment": "CONTROL_CLONE_RISK_CAP_57_5",
-  "gross_exposure_pct": 95.0,
+  "gross_exposure_pct": 100.0,
   "last_rebalance_month": "2026-12",
   "live_trading_locked": true,
-  "market_open": true,
-  "net_exposure_pct": 84.99999999999999,
+  "market_open": false,
+  "net_exposure_pct": 85.0,
   "neutral_sleeve": {
     "XLB": 0.16666666666666666,
     "XLE": 0.16666666666666666,
-    "XLF": -0.16666666666666666,
+    "XLK": -0.16666666666666666,
     "XLU": -0.16666666666666666,
     "XLV": 0.16666666666666666,
     "XLY": -0.16666666666666666
@@ -36,25 +36,21 @@
     "XLV": 0.3335558479566785,
     "XLY": -0.4967005502661736
   },
-  "signal_date": "2026-12-03",
+  "signal_date": "2026-12-04",
   "status": "RISK_CAP_57_5_HOLD",
   "strategy": "2",
   "target_weights": {
-    "BIL": 0.36125,
+    "BIL": 0.85,
     "XLB": 0.024999999999999998,
-    "XLE": 0.14408657228005856,
-    "XLF": -0.024999999999999998,
-    "XLP": 0.15851872855442195,
-    "XLU": 0.1861446991655194,
+    "XLE": 0.024999999999999998,
+    "XLK": -0.024999999999999998,
+    "XLU": -0.024999999999999998,
     "XLV": 0.024999999999999998,
     "XLY": -0.024999999999999998
   },
-  "timestamp_utc": "2026-12-03T17:12:36.209324+00:00",
+  "timestamp_utc": "2026-12-04T22:26:56.631362+00:00",
   "trading_blocked": false,
   "trend_sleeve": {
-    "BIL": 0.42500000000000004,
-    "XLE": 0.14010184974124537,
-    "XLP": 0.18649262182873172,
-    "XLU": 0.24840552843002284
+    "BIL": 1.0
   }
 }
