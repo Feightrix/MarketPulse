@@ -5,16 +5,16 @@
   "experiment": "CONTROL_CLONE_RISK_CAP_57_5",
   "initialized": true,
   "last_prices": {
-    "BIL": 91.44,
-    "XLE": 62.9,
-    "XLK": 160.8,
-    "XLP": 92.61,
-    "XLU": 44.39,
-    "XLV": 185.37,
-    "XLY": 119.95
+    "BIL": 91.45,
+    "XLE": 62.51,
+    "XLK": 157.24,
+    "XLP": 92.42,
+    "XLU": 44.17,
+    "XLV": 185.34,
+    "XLY": 117.33
   },
   "last_rebalance_month": "2026-12",
-  "last_signal_date": "2026-12-04",
+  "last_signal_date": "2026-12-07",
   "quantities": {
     "BIL": 9.53586109468403,
     "XLE": 5.422708283877648,
@@ -26,12 +26,12 @@
   },
   "rebalance_count": 5,
   "risk_cap": 0.575,
-  "shadow_equity": 2431.096952569001,
+  "shadow_equity": 2428.4588718013706,
   "target_weights": {
     "BIL": 0.85,
-    "XLB": 0.024999999999999998,
     "XLE": 0.024999999999999998,
     "XLK": -0.024999999999999998,
+    "XLP": 0.024999999999999998,
     "XLU": -0.024999999999999998,
     "XLV": 0.024999999999999998,
     "XLY": -0.024999999999999998
