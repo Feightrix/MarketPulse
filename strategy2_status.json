@@ -1,5 +1,5 @@
 {
-  "account_equity": 2428.4588718013706,
+  "account_equity": 2421.730328658957,
   "account_status": "ACTIVE",
   "broker_cash": 2495.1,
   "broker_cash_equity": 2495.1,
@@ -36,7 +36,7 @@
     "XLV": 0.3335558479566785,
     "XLY": -0.4967005502661736
   },
-  "signal_date": "2026-12-07",
+  "signal_date": "2026-12-08",
   "status": "RISK_CAP_57_5_HOLD",
   "strategy": "2",
   "target_weights": {
@@ -48,7 +48,7 @@
     "XLV": 0.024999999999999998,
     "XLY": -0.024999999999999998
   },
-  "timestamp_utc": "2026-12-08T04:16:05.843912+00:00",
+  "timestamp_utc": "2026-12-09T01:15:22.927012+00:00",
   "trading_blocked": false,
   "trend_sleeve": {
     "BIL": 1.0
