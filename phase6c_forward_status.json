@@ -6,5 +6,5 @@
     "Paper API GET /v2/account failed: HTTP 401: {\"message\": \"unauthorized.\"}\n"
   ],
   "status": "PAPER_READ_FAILED",
-  "timestamp_utc": "2026-12-10T09:28:31.806048+00:00"
+  "timestamp_utc": "2026-12-11T10:08:17.807701+00:00"
 }
