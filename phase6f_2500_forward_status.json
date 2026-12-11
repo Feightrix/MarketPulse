@@ -1,5 +1,5 @@
 {
-  "current_equity": 2418.09,
+  "current_equity": 2420.58,
   "execution": {
     "failed_order_count": 0,
     "fill_rate_pct": 100.0,
@@ -41,45 +41,45 @@
     },
     "IWM": {
       "avg_entry_price": 303.618,
-      "current_price": 262.99,
-      "market_value": 225.780334,
+      "current_price": 264.07,
+      "market_value": 226.707528,
       "qty": 0.858513,
-      "unrealized_pl": -34.879666
+      "unrealized_pl": -33.952472
     },
     "QQQ": {
       "avg_entry_price": 734.344,
-      "current_price": 629.95,
-      "market_value": 128.736582,
+      "current_price": 634.14,
+      "market_value": 129.59285,
       "qty": 0.20436,
-      "unrealized_pl": -21.333958
+      "unrealized_pl": -20.47769
     },
     "SPY": {
       "avg_entry_price": 775.764,
-      "current_price": 700.95,
-      "market_value": 260.10432,
+      "current_price": 704.26,
+      "market_value": 261.332575,
       "qty": 0.371074,
-      "unrealized_pl": -27.761531
+      "unrealized_pl": -26.533276
     },
     "XLE": {
       "avg_entry_price": 62.11,
-      "current_price": 60.32,
-      "market_value": 209.108207,
+      "current_price": 60.03,
+      "market_value": 208.102879,
       "qty": 3.466648,
-      "unrealized_pl": -6.2053
+      "unrealized_pl": -7.210628
     },
     "XLK": {
       "avg_entry_price": 191.656,
-      "current_price": 153.81,
-      "market_value": 50.588724,
+      "current_price": 154.95,
+      "market_value": 50.963675,
       "qty": 0.328904,
-      "unrealized_pl": -12.447701
+      "unrealized_pl": -12.07275
     },
     "XLP": {
       "avg_entry_price": 84.8,
-      "current_price": 90.02,
-      "market_value": 155.28252,
+      "current_price": 90.08,
+      "market_value": 155.386018,
       "qty": 1.724978,
-      "unrealized_pl": 9.004386
+      "unrealized_pl": 9.107884
     },
     "XLU": {
       "avg_entry_price": 43.88,
@@ -107,5 +107,5 @@
     "Waiting for the 4:00-4:59 PM ET close capture window"
   ],
   "status": "WAITING_CLOSE_WINDOW",
-  "timestamp_utc": "2026-12-11T10:08:10.658867+00:00"
+  "timestamp_utc": "2026-12-11T10:52:54.218278+00:00"
 }
