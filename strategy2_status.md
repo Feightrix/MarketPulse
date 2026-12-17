@@ -4,9 +4,9 @@
 
 - Experiment: **CONTROL_CLONE_RISK_CAP_57_5**
 - Risk cap: **57.5%**
-- Shadow equity: **$2,353.82**
+- Shadow equity: **$2,363.94**
 - Flat broker cash equity: **$2,495.10**
-- Signal date: **2026-12-16**
+- Signal date: **2026-12-17**
 - Gross exposure: **100.00%**
 - Net exposure: **+85.00%**
 - Profit-lock overlay: **OFF**
