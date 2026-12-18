@@ -1,5 +1,5 @@
 {
-  "current_equity": 2424.0,
+  "current_equity": 2425.7,
   "execution": {
     "failed_order_count": 0,
     "fill_rate_pct": 100.0,
@@ -41,31 +41,31 @@
     },
     "IWM": {
       "avg_entry_price": 303.618,
-      "current_price": 264.41,
-      "market_value": 226.999422,
+      "current_price": 264.65,
+      "market_value": 227.205465,
       "qty": 0.858513,
-      "unrealized_pl": -33.660578
+      "unrealized_pl": -33.454535
     },
     "QQQ": {
       "avg_entry_price": 734.344,
-      "current_price": 661.5773,
-      "market_value": 135.199937,
+      "current_price": 661.4336,
+      "market_value": 135.17057,
       "qty": 0.20436,
-      "unrealized_pl": -14.870603
+      "unrealized_pl": -14.89997
     },
     "SPY": {
       "avg_entry_price": 775.764,
-      "current_price": 716.01,
-      "market_value": 265.692695,
+      "current_price": 716.0,
+      "market_value": 265.688984,
       "qty": 0.371074,
-      "unrealized_pl": -22.173156
+      "unrealized_pl": -22.176867
     },
     "XLE": {
       "avg_entry_price": 62.11,
-      "current_price": 58.69,
-      "market_value": 203.457571,
+      "current_price": 58.9,
+      "market_value": 204.185567,
       "qty": 3.466648,
-      "unrealized_pl": -11.855936
+      "unrealized_pl": -11.12794
     },
     "XLK": {
       "avg_entry_price": 191.656,
@@ -76,24 +76,24 @@
     },
     "XLP": {
       "avg_entry_price": 84.8,
-      "current_price": 88.02,
-      "market_value": 151.832564,
+      "current_price": 88.5,
+      "market_value": 152.660553,
       "qty": 1.724978,
-      "unrealized_pl": 5.55443
+      "unrealized_pl": 6.382419
     },
     "XLU": {
       "avg_entry_price": 43.88,
-      "current_price": 42.72,
-      "market_value": -42.72,
+      "current_price": 42.83,
+      "market_value": -42.83,
       "qty": -1.0,
-      "unrealized_pl": 1.16
+      "unrealized_pl": 1.05
     },
     "XLV": {
       "avg_entry_price": 167.716,
-      "current_price": 177.8,
-      "market_value": 66.394787,
+      "current_price": 178.02,
+      "market_value": 66.47694,
       "qty": 0.373424,
-      "unrealized_pl": 3.765607
+      "unrealized_pl": 3.84776
     },
     "XLY": {
       "avg_entry_price": 117.26,
@@ -107,5 +107,5 @@
     "Waiting for the 4:00-4:59 PM ET close capture window"
   ],
   "status": "WAITING_CLOSE_WINDOW",
-  "timestamp_utc": "2026-12-17T23:33:52.714991+00:00"
+  "timestamp_utc": "2026-12-18T00:28:33.360054+00:00"
 }
