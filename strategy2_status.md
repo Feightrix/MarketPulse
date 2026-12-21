@@ -4,9 +4,9 @@
 
 - Experiment: **CONTROL_CLONE_RISK_CAP_57_5**
 - Risk cap: **57.5%**
-- Shadow equity: **$2,379.18**
+- Shadow equity: **$2,373.51**
 - Flat broker cash equity: **$2,495.10**
-- Signal date: **2026-12-18**
+- Signal date: **2026-12-21**
 - Gross exposure: **100.00%**
 - Net exposure: **+85.00%**
 - Profit-lock overlay: **OFF**
@@ -14,12 +14,13 @@
 - Live-money trading: **LOCKED**
 
 ## Current target weights
-- BIL: +85.000%
-- XLE: +2.500%
+- BIL: +43.185%
+- XLE: +19.472%
 - XLF: -2.500%
 - XLK: +2.500%
-- XLP: +2.500%
+- XLP: +24.843%
 - XLU: -2.500%
+- XLV: +2.500%
 - XLY: -2.500%
 
 Only RISK_CAP differs from frozen Strategy 1: 50.0% → 57.5%.
