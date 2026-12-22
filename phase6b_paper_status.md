@@ -2,7 +2,7 @@
 
 **Status: PAPER_AUTH_FAILED**
 
-- Timestamp UTC: 2026-12-21T22:30:55.551120+00:00
+- Timestamp UTC: 2026-12-22T20:47:25.200380+00:00
 - Paper endpoint only: **https://paper-api.alpaca.markets**
 
 ## Blockers
