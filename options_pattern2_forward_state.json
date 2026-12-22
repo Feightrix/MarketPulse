@@ -2,7 +2,7 @@
   "closed_trades": [],
   "daily": {
     "closed_pl_dollars": 0.0,
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "entries": 0,
     "locked": false
   },
@@ -427,6 +427,11 @@
       "date": "2026-12-21",
       "event": "NEW_TRADING_DAY",
       "ts_utc": "2026-12-21T21:20:14.795154+00:00"
+    },
+    {
+      "date": "2026-12-22",
+      "event": "NEW_TRADING_DAY",
+      "ts_utc": "2026-12-22T19:42:26.848095+00:00"
     }
   ],
   "last_signal_key": null,
