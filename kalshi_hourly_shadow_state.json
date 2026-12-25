@@ -1,7 +1,7 @@
 {
   "closed_trades": [],
   "daily": {
-    "2026-12-24": {
+    "2026-12-25": {
       "entries": 0,
       "risk_used_dollars": 0.0
     }
@@ -34,7 +34,7 @@
         "series": "KXNDQHUD"
       }
     ],
-    "ts_utc": "2026-12-24T23:34:13.674348+00:00"
+    "ts_utc": "2026-12-25T19:06:43.337487+00:00"
   },
   "open_trades": {},
   "traded_tickers": []
