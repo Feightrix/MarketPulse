@@ -2,7 +2,7 @@
 
 **Status: WAITING_CLOSE_WINDOW**
 
-- Timestamp UTC: 2026-12-31T00:59:10.592196+00:00
+- Timestamp UTC: 2026-12-31T01:40:34.990417+00:00
 - Official close equity: **$2,440.19**
 - Daily P/L: **$-1.33 (-0.0534%)**
 - Cumulative P/L: **$-9.64 (-0.3856%)**
@@ -23,15 +23,15 @@
 - Current capital-fit gate: **None**
 
 ## Holdings
-- BIL: +11.6069 shares | value $+1,060.44 | unrealized $-2.18
-- IWM: +0.858513 shares | value $+225.26 | unrealized $-35.40
-- QQQ: +0.20436 shares | value $+136.81 | unrealized $-13.26
-- SPY: +0.371074 shares | value $+270.71 | unrealized $-17.16
-- XLE: +3.46665 shares | value $+217.50 | unrealized $+2.18
-- XLK: +0.328904 shares | value $+54.36 | unrealized $-8.68
-- XLP: +1.72498 shares | value $+152.08 | unrealized $+5.80
-- XLU: -1 shares | value $-43.01 | unrealized $+0.87
-- XLV: +0.373424 shares | value $+67.53 | unrealized $+4.90
+- BIL: +11.6069 shares | value $+1,060.76 | unrealized $-1.86
+- IWM: +0.858513 shares | value $+225.25 | unrealized $-35.41
+- QQQ: +0.20436 shares | value $+136.86 | unrealized $-13.21
+- SPY: +0.371074 shares | value $+270.74 | unrealized $-17.13
+- XLE: +3.46665 shares | value $+217.25 | unrealized $+1.94
+- XLK: +0.328904 shares | value $+54.35 | unrealized $-8.69
+- XLP: +1.72498 shares | value $+151.97 | unrealized $+5.69
+- XLU: -1 shares | value $-43.00 | unrealized $+0.88
+- XLV: +0.373424 shares | value $+67.48 | unrealized $+4.85
 - XLY: -1 shares | value $-117.68 | unrealized $-0.42
 
 ## Forward-test gate
