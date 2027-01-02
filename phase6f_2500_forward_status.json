@@ -1,5 +1,5 @@
 {
-  "current_equity": 2434.42,
+  "current_equity": 2434.53,
   "execution": {
     "failed_order_count": 0,
     "fill_rate_pct": 100.0,
@@ -31,81 +31,10 @@
     "worst_completed_month_pct": -0.38559999999999706
   },
   "phase": "6F",
-  "positions": {
-    "BIL": {
-      "avg_entry_price": 91.55,
-      "current_price": 91.41,
-      "market_value": 1060.991117,
-      "qty": 11.606948,
-      "unrealized_pl": -1.624972
-    },
-    "IWM": {
-      "avg_entry_price": 303.618,
-      "current_price": 259.94,
-      "market_value": 223.161869,
-      "qty": 0.858513,
-      "unrealized_pl": -37.498131
-    },
-    "QQQ": {
-      "avg_entry_price": 734.344,
-      "current_price": 661.97,
-      "market_value": 135.280189,
-      "qty": 0.20436,
-      "unrealized_pl": -14.790351
-    },
-    "SPY": {
-      "avg_entry_price": 775.764,
-      "current_price": 723.41,
-      "market_value": 268.438642,
-      "qty": 0.371074,
-      "unrealized_pl": -19.427209
-    },
-    "XLE": {
-      "avg_entry_price": 62.11,
-      "current_price": 62.74,
-      "market_value": 217.497496,
-      "qty": 3.466648,
-      "unrealized_pl": 2.183989
-    },
-    "XLK": {
-      "avg_entry_price": 191.656,
-      "current_price": 162.99,
-      "market_value": 53.608063,
-      "qty": 0.328904,
-      "unrealized_pl": -9.428362
-    },
-    "XLP": {
-      "avg_entry_price": 84.8,
-      "current_price": 87.88,
-      "market_value": 151.591067,
-      "qty": 1.724978,
-      "unrealized_pl": 5.312933
-    },
-    "XLU": {
-      "avg_entry_price": 43.88,
-      "current_price": 42.62,
-      "market_value": -42.62,
-      "qty": -1.0,
-      "unrealized_pl": 1.26
-    },
-    "XLV": {
-      "avg_entry_price": 167.716,
-      "current_price": 179.66,
-      "market_value": 67.089356,
-      "qty": 0.373424,
-      "unrealized_pl": 4.460176
-    },
-    "XLY": {
-      "avg_entry_price": 117.26,
-      "current_price": 116.83,
-      "market_value": -116.83,
-      "qty": -1.0,
-      "unrealized_pl": 0.43
-    }
-  },
+  "positions": {},
   "problems": [
-    "Waiting for the 4:00-4:59 PM ET close capture window"
+    "No U.S. equity market session on this date"
   ],
-  "status": "WAITING_CLOSE_WINDOW",
-  "timestamp_utc": "2027-01-01T01:53:05.799715+00:00"
+  "status": "MARKET_CLOSED_NO_SNAPSHOT",
+  "timestamp_utc": "2027-01-02T01:10:30.528853+00:00"
 }

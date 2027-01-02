@@ -1,9 +1,9 @@
 # MarketPulse Phase 6F — $2,500 Forward Test
 
-**Status: WAITING_CLOSE_WINDOW**
+**Status: MARKET_CLOSED_NO_SNAPSHOT**
 
-- Timestamp UTC: 2027-01-01T01:53:05.799715+00:00
-- Official close equity: **$2,434.42**
+- Timestamp UTC: 2027-01-02T01:10:30.528853+00:00
+- Official close equity: **$2,434.53**
 - Daily P/L: **$-1.33 (-0.0534%)**
 - Cumulative P/L: **$-9.64 (-0.3856%)**
 - Max drawdown: **0.39%**
@@ -23,21 +23,11 @@
 - Current capital-fit gate: **None**
 
 ## Holdings
-- BIL: +11.6069 shares | value $+1,060.99 | unrealized $-1.62
-- IWM: +0.858513 shares | value $+223.16 | unrealized $-37.50
-- QQQ: +0.20436 shares | value $+135.28 | unrealized $-14.79
-- SPY: +0.371074 shares | value $+268.44 | unrealized $-19.43
-- XLE: +3.46665 shares | value $+217.50 | unrealized $+2.18
-- XLK: +0.328904 shares | value $+53.61 | unrealized $-9.43
-- XLP: +1.72498 shares | value $+151.59 | unrealized $+5.31
-- XLU: -1 shares | value $-42.62 | unrealized $+1.26
-- XLV: +0.373424 shares | value $+67.09 | unrealized $+4.46
-- XLY: -1 shares | value $-116.83 | unrealized $+0.43
 
 ## Forward-test gate
 
 ## Notes
-- Waiting for the 4:00-4:59 PM ET close capture window
+- No U.S. equity market session on this date
 
 ## Rule
 Phase 6F is read-only. It cannot place orders, modify Phase 5H, or enable live-money trading.
